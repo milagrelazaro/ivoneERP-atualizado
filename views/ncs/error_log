@@ -1,0 +1,8 @@
+[14-Jun-2025 10:20:40 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ncs/artremove.php on line 15
+[14-Jun-2025 10:20:53 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ncs/qtd_decrease.php on line 15
+[14-Jun-2025 10:20:53 Africa/Maputo] PHP Warning:  Undefined variable $p in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ncs/qtd_decrease.php on line 23
+[14-Jun-2025 10:20:53 Africa/Maputo] PHP Warning:  Undefined variable $ivas in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ncs/qtd_decrease.php on line 31
+[27-Jul-2025 22:06:28 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ncs/qtd_decrease.php on line 15
+[27-Jul-2025 22:06:28 Africa/Maputo] PHP Warning:  Undefined variable $p in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ncs/qtd_decrease.php on line 23
+[27-Jul-2025 22:06:28 Africa/Maputo] PHP Warning:  Undefined variable $ivas in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ncs/qtd_decrease.php on line 31
+[03-Sep-2025 19:55:50 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ncs/artremove.php on line 15

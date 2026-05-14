@@ -1,0 +1,2 @@
+[18-Mar-2024 08:25:08 UTC] PHP Warning:  Undefined array key "user" in /home/farmaci5/ivoneerp.farmacia-primavera.com/dao/login/login.php on line 5
+[18-Mar-2024 08:25:08 UTC] PHP Warning:  Undefined array key "pass" in /home/farmaci5/ivoneerp.farmacia-primavera.com/dao/login/login.php on line 6

@@ -1,0 +1,169 @@
+[18-Mar-2024 23:20:11 Africa/Maputo] PHP Fatal error:  Uncaught TypeError: mysqli_fetch_array(): Argument #1 ($result) must be of type mysqli_result, bool given in /home/farmaci5/ivoneerp.farmacia-primavera.com/views/boxpos/print_caixa.php:79
+Stack trace:
+#0 /home/farmaci5/ivoneerp.farmacia-primavera.com/views/boxpos/print_caixa.php(79): mysqli_fetch_array()
+#1 {main}
+  thrown in /home/farmaci5/ivoneerp.farmacia-primavera.com/views/boxpos/print_caixa.php on line 79
+[16-Apr-2025 07:33:15 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[16-Apr-2025 07:33:15 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[16-Apr-2025 07:33:16 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[17-Apr-2025 07:19:44 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[17-Apr-2025 07:19:44 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[17-Apr-2025 07:19:44 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[24-Apr-2025 09:15:44 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[24-Apr-2025 09:15:44 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[24-Apr-2025 09:15:44 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[24-Apr-2025 09:15:45 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[24-Apr-2025 09:15:45 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[24-Apr-2025 09:15:45 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[24-Apr-2025 09:15:45 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[24-Apr-2025 09:15:45 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[24-Apr-2025 09:15:45 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[27-Apr-2025 17:48:06 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[27-Apr-2025 17:48:06 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[27-Apr-2025 17:48:06 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[27-Apr-2025 17:54:44 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[27-Apr-2025 17:54:44 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[27-Apr-2025 17:54:44 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[03-May-2025 09:07:00 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[03-May-2025 09:07:00 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[03-May-2025 09:07:00 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[23-May-2025 07:00:28 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[23-May-2025 07:00:28 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[23-May-2025 07:00:28 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[25-May-2025 23:42:35 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[25-May-2025 23:42:35 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[25-May-2025 23:42:35 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[25-May-2025 23:42:36 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[25-May-2025 23:42:36 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[25-May-2025 23:42:36 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[25-May-2025 23:42:36 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[25-May-2025 23:42:36 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[25-May-2025 23:42:36 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[29-May-2025 07:16:53 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[29-May-2025 07:16:53 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[29-May-2025 07:16:53 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[01-Jun-2025 07:53:43 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[01-Jun-2025 07:53:43 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[01-Jun-2025 07:53:43 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[01-Jun-2025 07:58:43 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[01-Jun-2025 07:58:43 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[01-Jun-2025 07:58:43 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[04-Jun-2025 09:33:15 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[04-Jun-2025 09:33:15 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[04-Jun-2025 09:33:15 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[04-Jun-2025 09:33:16 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[04-Jun-2025 09:33:16 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[04-Jun-2025 09:33:16 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[04-Jun-2025 09:33:16 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[04-Jun-2025 09:33:16 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[04-Jun-2025 09:33:16 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[06-Jun-2025 09:42:56 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[06-Jun-2025 09:42:56 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[06-Jun-2025 09:42:57 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[06-Jun-2025 09:42:57 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[06-Jun-2025 09:42:57 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[06-Jun-2025 09:42:57 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[06-Jun-2025 09:42:57 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[06-Jun-2025 09:42:57 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[06-Jun-2025 09:42:57 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[13-Jun-2025 22:28:13 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[13-Jun-2025 22:28:13 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[13-Jun-2025 22:28:13 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[13-Jun-2025 22:28:13 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[13-Jun-2025 22:28:13 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[23-Jun-2025 14:53:54 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[23-Jun-2025 14:53:54 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[23-Jun-2025 14:53:54 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[23-Jun-2025 14:53:54 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[23-Jun-2025 14:53:54 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[23-Jun-2025 17:03:51 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[23-Jun-2025 17:03:51 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[23-Jun-2025 17:03:51 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[23-Jun-2025 17:03:51 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[23-Jun-2025 17:03:51 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[24-Jun-2025 01:13:50 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[24-Jun-2025 01:13:50 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[24-Jun-2025 01:13:50 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[24-Jun-2025 01:13:50 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[24-Jun-2025 01:13:50 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[25-Jun-2025 15:20:46 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[25-Jun-2025 15:20:46 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[25-Jun-2025 15:20:46 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[25-Jun-2025 15:20:46 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[25-Jun-2025 15:20:46 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[30-Jun-2025 11:31:39 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[30-Jun-2025 11:31:39 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[30-Jun-2025 11:31:39 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[30-Jun-2025 11:31:39 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[30-Jun-2025 11:31:39 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[30-Jun-2025 22:12:41 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[30-Jun-2025 22:12:41 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[30-Jun-2025 22:12:41 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[30-Jun-2025 22:12:41 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[30-Jun-2025 22:12:41 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[02-Jul-2025 12:17:32 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[02-Jul-2025 12:17:32 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[02-Jul-2025 12:17:32 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[02-Jul-2025 12:17:32 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[02-Jul-2025 12:17:32 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[03-Jul-2025 16:32:50 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[03-Jul-2025 16:32:50 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[03-Jul-2025 16:32:50 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[03-Jul-2025 16:33:41 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[03-Jul-2025 16:33:41 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[03-Jul-2025 16:33:41 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[09-Aug-2025 16:06:14 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[09-Aug-2025 16:06:14 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[09-Aug-2025 16:06:14 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[09-Aug-2025 16:06:14 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[09-Aug-2025 16:06:14 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[10-Aug-2025 08:19:10 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[10-Aug-2025 08:19:10 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[10-Aug-2025 08:19:10 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[19-Aug-2025 02:38:09 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[19-Aug-2025 02:38:09 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[19-Aug-2025 02:38:09 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[19-Aug-2025 02:38:09 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[19-Aug-2025 02:38:09 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[19-Aug-2025 02:38:09 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[19-Aug-2025 02:38:10 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[19-Aug-2025 02:38:10 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[28-Aug-2025 00:31:08 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[28-Aug-2025 00:31:08 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[28-Aug-2025 00:31:09 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[28-Aug-2025 00:31:55 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[28-Aug-2025 00:31:55 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[28-Aug-2025 00:31:55 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[28-Aug-2025 00:31:55 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[28-Aug-2025 00:31:55 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[30-Aug-2025 11:38:40 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[30-Aug-2025 11:38:40 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[30-Aug-2025 11:38:40 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[30-Aug-2025 11:38:40 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[30-Aug-2025 11:38:40 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[30-Aug-2025 22:05:58 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 10
+[30-Aug-2025 22:05:58 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[30-Aug-2025 22:05:58 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[30-Aug-2025 22:05:58 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 16
+[30-Aug-2025 22:05:58 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[31-Aug-2025 13:56:42 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[31-Aug-2025 13:56:42 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[31-Aug-2025 13:56:42 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[31-Aug-2025 13:56:43 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[31-Aug-2025 13:56:43 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[31-Aug-2025 13:56:43 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[31-Aug-2025 13:56:43 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 12
+[31-Aug-2025 13:56:43 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 14
+[31-Aug-2025 13:56:43 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/boxpos/print_caixa.php on line 122
+[09-Sep-2025 12:34:13 Africa/Maputo] PHP Notice:  Undefined index: nomeUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 12
+[09-Sep-2025 12:34:13 Africa/Maputo] PHP Notice:  Undefined index: categoriaUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 14
+[09-Sep-2025 12:34:13 Africa/Maputo] PHP Notice:  Undefined index: nomeUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 122
+[09-Sep-2025 12:34:13 Africa/Maputo] PHP Notice:  Undefined index: nomeUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 12
+[09-Sep-2025 12:34:13 Africa/Maputo] PHP Notice:  Undefined index: categoriaUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 14
+[09-Sep-2025 12:34:13 Africa/Maputo] PHP Notice:  Undefined index: nomeUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 122
+[09-Sep-2025 12:34:14 Africa/Maputo] PHP Notice:  Undefined index: nomeUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 12
+[09-Sep-2025 12:34:14 Africa/Maputo] PHP Notice:  Undefined index: categoriaUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 14
+[09-Sep-2025 12:34:14 Africa/Maputo] PHP Notice:  Undefined index: nomeUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 122
+[10-Sep-2025 07:16:05 Africa/Maputo] PHP Notice:  Undefined index: nomeUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 12
+[10-Sep-2025 07:16:05 Africa/Maputo] PHP Notice:  Undefined index: categoriaUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 14
+[10-Sep-2025 07:16:05 Africa/Maputo] PHP Notice:  Undefined index: nomeUsuario in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/boxpos/print_caixa.php on line 122

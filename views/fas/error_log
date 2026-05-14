@@ -1,0 +1,43 @@
+[18-Mar-2024 11:23:01 Africa/Maputo] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/farmaci5/ivoneerp.farmacia-primavera.com/views/fas/show_tot.php on line 18
+[18-Mar-2024 11:23:23 Africa/Maputo] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/farmaci5/ivoneerp.farmacia-primavera.com/views/fas/show_tot.php on line 18
+[18-Mar-2024 23:30:42 Africa/Maputo] PHP Warning:  Trying to access array offset on value of type null in /home/farmaci5/ivoneerp.farmacia-primavera.com/views/fas/criarpedido.php on line 104
+[18-Mar-2024 23:30:42 Africa/Maputo] PHP Warning:  Trying to access array offset on value of type null in /home/farmaci5/ivoneerp.farmacia-primavera.com/views/fas/criarpedido.php on line 120
+[19-Mar-2024 09:00:55 Africa/Maputo] PHP Warning:  Trying to access array offset on value of type null in /home/farmaci5/ivoneerp.farmacia-primavera.com/views/fas/criarpedido.php on line 104
+[19-Mar-2024 09:00:55 Africa/Maputo] PHP Warning:  Trying to access array offset on value of type null in /home/farmaci5/ivoneerp.farmacia-primavera.com/views/fas/criarpedido.php on line 120
+[02-May-2025 13:34:33 Africa/Maputo] PHP Warning:  Trying to access array offset on value of type null in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 133
+[02-May-2025 13:34:33 Africa/Maputo] PHP Warning:  Trying to access array offset on value of type null in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 149
+[13-Jun-2025 20:01:32 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 9
+[13-Jun-2025 20:01:32 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 10
+[13-Jun-2025 20:01:32 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 11
+[13-Jun-2025 20:01:32 Africa/Maputo] PHP Warning:  Undefined array key "codbar" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 18
+[13-Jun-2025 20:01:32 Africa/Maputo] PHP Warning:  Trying to access array offset on value of type null in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 33
+[13-Jun-2025 20:01:39 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/artremove.php on line 15
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 11
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 12
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 13
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "cliente" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 20
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "utente" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 21
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "prazo" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 22
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "metodo" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 23
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "condicoes" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 24
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "apolice" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 25
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "codigo1" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 26
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "codigo2" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 27
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined array key "codigo3" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 28
+[13-Jun-2025 20:01:40 Africa/Maputo] PHP Warning:  Undefined variable $percentagemDisc in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/criarpedido.php on line 51
+[13-Jun-2025 20:01:44 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_decrease.php on line 15
+[13-Jun-2025 20:01:44 Africa/Maputo] PHP Warning:  Undefined variable $p in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_decrease.php on line 23
+[13-Jun-2025 20:01:44 Africa/Maputo] PHP Warning:  Undefined variable $ivas in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_decrease.php on line 31
+[13-Jun-2025 20:01:44 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_increase.php on line 15
+[13-Jun-2025 20:01:44 Africa/Maputo] PHP Warning:  Undefined variable $p in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_increase.php on line 23
+[13-Jun-2025 20:01:44 Africa/Maputo] PHP Warning:  Undefined variable $ivas in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_increase.php on line 31
+[13-Jun-2025 20:01:45 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_update.php on line 15
+[13-Jun-2025 20:01:45 Africa/Maputo] PHP Warning:  Undefined array key "novoValor" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_update.php on line 16
+[13-Jun-2025 20:01:45 Africa/Maputo] PHP Warning:  Undefined variable $p in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_update.php on line 24
+[13-Jun-2025 20:01:45 Africa/Maputo] PHP Warning:  Undefined variable $ivas in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/qtd_update.php on line 32
+[13-Jul-2025 01:28:46 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 9
+[13-Jul-2025 01:28:46 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 10
+[13-Jul-2025 01:28:46 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 11
+[13-Jul-2025 01:28:46 Africa/Maputo] PHP Warning:  Undefined array key "codbar" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 18
+[13-Jul-2025 01:28:46 Africa/Maputo] PHP Warning:  Trying to access array offset on value of type null in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/addarttempbarcode.php on line 33
+[07-Aug-2025 00:20:11 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/fas/artremove.php on line 15

@@ -1,0 +1,32 @@
+[14-Jun-2025 13:04:48 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttempbarcode.php on line 9
+[14-Jun-2025 13:04:48 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttempbarcode.php on line 10
+[14-Jun-2025 13:04:48 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttempbarcode.php on line 11
+[14-Jun-2025 13:04:48 Africa/Maputo] PHP Warning:  Undefined array key "codbar" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttempbarcode.php on line 18
+[14-Jun-2025 13:04:49 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttemp.php on line 9
+[14-Jun-2025 13:04:49 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttemp.php on line 10
+[14-Jun-2025 13:04:49 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttemp.php on line 11
+[14-Jun-2025 13:04:49 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttemp.php on line 18
+[14-Jun-2025 13:04:49 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/qtd_update.php on line 15
+[14-Jun-2025 13:04:49 Africa/Maputo] PHP Warning:  Undefined array key "novoValor" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/qtd_update.php on line 16
+[14-Jun-2025 13:04:53 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/qtd_increase.php on line 15
+[14-Jun-2025 13:04:59 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/artremove.php on line 15
+[14-Jun-2025 13:04:59 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/qtd_decrease.php on line 15
+[14-Jun-2025 13:05:26 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/criarrqinterna.php on line 9
+[14-Jun-2025 13:05:26 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/criarrqinterna.php on line 10
+[14-Jun-2025 13:05:26 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/criarrqinterna.php on line 11
+[14-Jun-2025 13:05:26 Africa/Maputo] PHP Warning:  Undefined array key "sector" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/criarrqinterna.php on line 18
+[14-Jun-2025 13:05:26 Africa/Maputo] PHP Warning:  Undefined array key "utente" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/criarrqinterna.php on line 19
+[14-Jun-2025 13:05:26 Africa/Maputo] PHP Warning:  Undefined array key "motivo" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/criarrqinterna.php on line 20
+[04-Aug-2025 08:48:09 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttemp.php on line 9
+[04-Aug-2025 08:48:09 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttemp.php on line 10
+[04-Aug-2025 08:48:09 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttemp.php on line 11
+[04-Aug-2025 08:48:09 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/addarttemp.php on line 18
+[05-Aug-2025 06:50:07 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/artremove.php on line 15
+[28-Aug-2025 00:57:00 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/qtd_increase.php on line 15
+[01-Sep-2025 16:12:01 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/ris/artremove.php on line 15
+[09-Sep-2025 11:16:05 UTC] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/ris/nrpedido.php on line 24
+[09-Sep-2025 13:16:05 Africa/Maputo] PHP Warning:  A non-numeric value encountered in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/ris/nrpedido.php on line 24
+[09-Sep-2025 11:16:06 UTC] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/ris/nrpedido.php on line 24
+[09-Sep-2025 13:16:06 Africa/Maputo] PHP Warning:  A non-numeric value encountered in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/ris/nrpedido.php on line 24
+[09-Sep-2025 11:16:07 UTC] PHP Deprecated:  The behavior of unparenthesized expressions containing both '.' and '+'/'-' will change in PHP 8: '+'/'-' will take a higher precedence in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/ris/nrpedido.php on line 24
+[09-Sep-2025 13:16:07 Africa/Maputo] PHP Warning:  A non-numeric value encountered in /home/zeonsulg/public_html/farmacia1.villanova.co.mz/views/ris/nrpedido.php on line 24

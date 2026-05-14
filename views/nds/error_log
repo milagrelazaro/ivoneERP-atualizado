@@ -1,0 +1,41 @@
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 11
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 12
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 13
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "cliente" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 20
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "utente" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 21
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "fatura" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 22
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "prazo" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 23
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "metodo" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 24
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "condicoes" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 25
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "apolice" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 26
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "codigo1" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 27
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined array key "codigo2" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 28
+[14-Jun-2025 16:50:47 Africa/Maputo] PHP Warning:  Undefined variable $percentagemDisc in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 51
+[14-Jun-2025 16:50:48 Africa/Maputo] PHP Warning:  Undefined array key "idProduto" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/artremove.php on line 15
+[14-Jun-2025 16:50:48 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_increase.php on line 15
+[14-Jun-2025 16:50:48 Africa/Maputo] PHP Warning:  Undefined variable $p in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_increase.php on line 23
+[14-Jun-2025 16:50:48 Africa/Maputo] PHP Warning:  Undefined variable $ivas in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_increase.php on line 31
+[14-Jun-2025 16:50:50 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_decrease.php on line 15
+[14-Jun-2025 16:50:50 Africa/Maputo] PHP Warning:  Undefined variable $p in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_decrease.php on line 23
+[14-Jun-2025 16:50:50 Africa/Maputo] PHP Warning:  Undefined variable $ivas in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_decrease.php on line 31
+[14-Jun-2025 16:50:55 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/addarttempbarcode.php on line 9
+[14-Jun-2025 16:50:55 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/addarttempbarcode.php on line 10
+[14-Jun-2025 16:50:55 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/addarttempbarcode.php on line 11
+[14-Jun-2025 16:50:55 Africa/Maputo] PHP Warning:  Undefined array key "codbar" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/addarttempbarcode.php on line 18
+[14-Jun-2025 16:50:55 Africa/Maputo] PHP Warning:  Undefined array key "id" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_update.php on line 15
+[14-Jun-2025 16:50:55 Africa/Maputo] PHP Warning:  Undefined array key "novoValor" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_update.php on line 16
+[14-Jun-2025 16:50:55 Africa/Maputo] PHP Warning:  Undefined variable $p in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_update.php on line 24
+[14-Jun-2025 16:50:55 Africa/Maputo] PHP Warning:  Undefined variable $ivas in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/qtd_update.php on line 32
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "idUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 11
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "nomeUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 12
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "categoriaUsuario" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 13
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "cliente" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 20
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "utente" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 21
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "fatura" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 22
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "prazo" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 23
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "metodo" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 24
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "condicoes" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 25
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "apolice" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 26
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "codigo1" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 27
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined array key "codigo2" in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 28
+[01-Aug-2025 23:00:30 Africa/Maputo] PHP Warning:  Undefined variable $percentagemDisc in /home/crbhlspv/public_html/villanova.ivoneerp.com/views/nds/criarnotadedebito.php on line 51
