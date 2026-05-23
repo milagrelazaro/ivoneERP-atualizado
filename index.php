@@ -20,6 +20,9 @@ if ($install == false) {
 	<link rel="shorcut icon"  href="img/config/iCone.png">
 	<link rel="stylesheet" type="text/css" href="css/login.css">
 	<script type="text/javascript" src="js/jquery-3.3.1.min.js"></script>
+	<!-- Bootstrap para o modal e alertas -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body>
 <div class="principal">
@@ -133,6 +136,32 @@ if ($install == false) {
 				</div>
 			</div>
 		</form>
+		<!-- BOT脙O DO LEITOR DE ASSIDUIDADE -->
+        <div style="text-align:center; margin-top:5px;">
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalLeitor">
+                馃搵 Leitor de Assiduidade
+            </button>
+        </div>
+        
+        <!-- MODAL DO LEITOR -->
+<div class="modal fade" id="modalLeitor" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title">Registo de Assiduidade</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center">
+        <p>Digite o seu c贸digo de assiduidade para marcar entrada ou sa铆da.</p>
+        <input type="password" id="codigoAssiduidade" class="form-control text-center" placeholder="C贸digo do funcion谩rio">
+        <div id="alertaLeitor" class="mt-3"></div>
+      </div>
+      <div class="modal-footer">
+        <button id="btnSubmeterLeitor" class="btn btn-success w-100">Confirmar</button>
+      </div>
+    </div>
+  </div>
+</div>
 	</div>
 </div>
 
@@ -172,6 +201,33 @@ if ($install == false) {
 		    document.msExitFullscreen();
 		  }
 		}
+		// SUBMISS脙O DO C脫DIGO DE ASSIDUIDADE
+    $("#btnSubmeterLeitor").on('click', function(){
+        var codigo = $("#codigoAssiduidade").val().trim();
+        if(codigo == ''){
+            $("#alertaLeitor").html('<div class="alert alert-warning">Digite o c贸digo primeiro!</div>');
+            return;
+        }
+
+        $.ajax({
+            url: "dao/assiduidade/leitor.php",
+            method: "POST",
+            data: {codigo: codigo},
+            success: function(res){
+                $("#alertaLeitor").html('<div class="alert alert-success">'+res+'</div>');
+            
+                // Fecha o modal depois de 1,5 segundos
+                setTimeout(function(){
+                    $("#modalLeitor").modal('hide');
+                    $("#codigoAssiduidade").val(''); // limpa o campo
+                    $("#alertaLeitor").html(''); // limpa o alerta
+                }, 3000);
+            },
+            error: function(){
+                $("#alertaLeitor").html('<div class="alert alert-danger">Erro na comunica莽茫o com o servidor.</div>');
+            }
+        });
+    });
 	});
 </script>
 </body>
